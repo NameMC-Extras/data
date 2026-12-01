@@ -335,11 +335,18 @@
         "tester_category": "virtual",
         "render_texture": "bb384a1079b9a6f2811520c7991b6e8150d02e5a96457e44509e30822f72f38e"
     },
-        {
+    {
         "id": "d84910543ee2842f",
         "description": "This cape was given out to players who pre-ordered Minecraft Dungeons II",
         "name": "Twisted",
         "tester_category": "virtual",
         "render_texture": "24aafc451aa2cc34ddc7265211678585c0ef4da4d32edb75ecec1bd8b5408381"
+    },
+    {
+        "id": "f4cfbaf2a46dbc51",
+        "description": "This cape was given out to players who redeemed the code ALWAYSFROSTY in Minecraft Dungeons II through December 1 to December 31, 2026",
+        "name": "Snow Golem",
+        "tester_category": "virtual",
+        "render_texture": "8ceca07cadf7ab8ece2cb9506f440ea3c69c28f6e0aec1c01b7c0e995ab40295"
     }
 ]
