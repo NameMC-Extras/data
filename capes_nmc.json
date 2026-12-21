@@ -348,5 +348,26 @@
         "name": "Snow Golem",
         "tester_category": "virtual",
         "render_texture": "8ceca07cadf7ab8ece2cb9506f440ea3c69c28f6e0aec1c01b7c0e995ab40295"
+    },
+    {
+        "id": "7da3425a5c89a94f",
+        "description": "This cape was given out to players who completed challenges in the Snowball Showdown event in Minecraft Bedrock from December 26, 2026 to January 2, 2027",
+        "name": "Cold Shoulder",
+        "tester_category": "virtual",
+        "render_texture": "55032453be4d78f15d16b12c39147fbf904a25c026e977173eb16d095d81eb9b"
+    },
+    {
+        "id": "6f6cd36fd1dd02de",
+        "description": "This cape was given out to players who completed challenges in the Snowball Showdown event in Minecraft Bedrock from December 26, 2026 to January 2, 2027",
+        "name": "Pounce",
+        "tester_category": "virtual",
+        "render_texture": "68132f1cd400305b4f8e96657cafb8b3449aefd22cb543061a9854c80"
+    },
+    {
+        "id": "876b8183778be6cf",
+        "description": "This cape was given out to players who completed challenges in the Snowball Showdown event in Minecraft Bedrock from December 26, 2026 to January 2, 2027",
+        "name": "Winter Wings",
+        "tester_category": "virtual",
+        "render_texture": "1c4803aeca9de2a7a493a400313d084db932e2a5f512461cbc2e5586850b55a0"
     }
 ]
