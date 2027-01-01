@@ -369,5 +369,12 @@
         "name": "Winter Wings",
         "tester_category": "virtual",
         "render_texture": "1c4803aeca9de2a7a493a400313d084db932e2a5f512461cbc2e5586850b55a0"
+    },
+    {
+        "id": "7ff6a0ece5f04250",
+        "description": "This cape was given out to players on the winning team or players who completed all 56 Daily Icebreaker challenges during the Snowball Showdown event in Minecraft Bedrock from December 26, 2026 to January 2, 2027",
+        "name": "Avalanche",
+        "tester_category": "virtual",
+        "render_texture": "c275a6908ba69d659dbe4bfbb238d976b49f466c5147942a14c1b11e3360f77a"
     }
 ]
